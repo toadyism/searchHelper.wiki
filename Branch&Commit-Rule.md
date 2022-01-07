@@ -10,6 +10,8 @@ translation chrome extension
 4. QA branch Test
 5. PR on Master branch
 
+% 코드리뷰 필수
+
 # Branch Naming rule
 ```
 TRANS-issue number 
