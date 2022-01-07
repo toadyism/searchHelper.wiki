@@ -22,11 +22,8 @@ ex) TRANS-13
 # Commit Message
 ```
  [date][workerName][Branch Name]
-
  -message
-
  -messgae
-
  -messgae
 
  ex)
