@@ -1,14 +1,12 @@
-# Translator
+# Search Helper
 
-translation chrome extension
+Search Helper chrome extension
 
 # Branch strategy
 
 1. Check out from master branch
 2. Coding & Test
-3. PR on QA branch
-4. QA branch Test
-5. PR on Master branch
+3. PR on Main branch
 
 % 코드리뷰 필수
 
@@ -28,7 +26,7 @@ ex) BR-13
 
  ex)
 
- [2021-12-30][crlee][BR-3]
+ [2022-01-10][crlee][BR-3]
  - 회원가입 아이디 중복체크 기능 개발
  - 단위테스트 수정
  ```
