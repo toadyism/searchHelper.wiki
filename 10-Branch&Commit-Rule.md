@@ -14,10 +14,10 @@ translation chrome extension
 
 # Branch Naming rule
 ```
-TRANS-issue number 
+BR-issue number 
 ```
 
-ex) TRANS-13
+ex) BR-13
 
 # Commit Message
 ```
@@ -28,7 +28,7 @@ ex) TRANS-13
 
  ex)
 
- [2021-12-30][crlee][TRANS-이슈13]
+ [2021-12-30][crlee][BR-3]
  - 회원가입 아이디 중복체크 기능 개발
  - 단위테스트 수정
  ```
