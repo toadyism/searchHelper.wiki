@@ -1,3 +1,4 @@
-#Rule
-1. 변수명의 단어와 단어 사이는 무조건 UnderScore로 이은다
-2. 변수 사이는 무조건 띄어쓴다
+# Rule
+
+1. 변수 선언시 Camel표기법 권장 ex) incheonAirport
+2. 변수 사이는 무조건 띄어쓴다 ex) c = a + b
