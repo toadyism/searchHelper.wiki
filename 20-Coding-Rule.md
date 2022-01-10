@@ -8,6 +8,7 @@ ex) String incheonAirport
 
 
 2. 변수 사이는 무조건 띄어쓴다 
+
 `
 ex) c = a + b
 `
