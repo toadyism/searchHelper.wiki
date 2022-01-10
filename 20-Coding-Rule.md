@@ -4,6 +4,7 @@
 
 ```
 ex) String incheonAirport
+    function getAuriGroupWare()
 ```
 
 
