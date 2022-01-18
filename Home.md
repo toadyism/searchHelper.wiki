@@ -1,3 +1,4 @@
 Welcome to the searchHelper wiki!
 
-해봅시다.
+
+[Download in Chrome Web Store](https://chrome.google.com/webstore/detail/search-helper/pbalkmddbecamcfjabbpfeiiolaoefea/related?hl=ko&authuser=0)
